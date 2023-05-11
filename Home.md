@@ -1,4 +1,4 @@
-Welcome to the G00403502 wiki!
+
 <img width="475" alt="image" src="https://github.com/FordeTimmy/G00403502/assets/123365104/74c04b3d-79b2-4de9-990e-b4a3def0108a">
 This image shows the home screen of my weather app from http://localhost:8200/
 <img width="517" alt="image" src="https://github.com/FordeTimmy/G00403502/assets/123365104/ca8ee25b-64ed-40dc-8eb3-f23bed7cfb4f">
